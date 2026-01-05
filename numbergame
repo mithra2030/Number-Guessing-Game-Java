@@ -15,26 +15,26 @@ public class GuessNumber {
         int low = 1;
         int high = 100;
 
-        System.out.println("🎯 NUMBER GUESSING GAME 🎯");
+        System.out.println("NUMBER GUESSING GAME ");
         System.out.println("Guess a number between 1 and 100");
 
         do {
-            System.out.println("\n👉 Current Range: " + low + " to " + high);
+            System.out.println("\n Current Range: " + low + " to " + high);
             System.out.print("Enter your guess: ");
             guess = sc.nextInt();
             attempts++;
 
             if (guess < low || guess > high) {
-                System.out.println("❌ Invalid! Guess within the range.");
+                System.out.println(" Invalid! Guess within the range.");
             } else if (guess > secretNumber) {
-                System.out.println("📉 Too High!");
+                System.out.println("Too High!");
                 high = guess - 1;   // range reduced
             } else if (guess < secretNumber) {
-                System.out.println("📈 Too Low!");
+                System.out.println("Too Low!");
                 low = guess + 1;    // range reduced
             } else {
-                System.out.println("🎉 Correct! You won!");
-                System.out.println("🏆 Attempts taken: " + attempts);
+                System.out.println("Correct! You won!");
+                System.out.println("Attempts taken: " + attempts);
             }
 
         } while (guess != secretNumber);
